@@ -3,106 +3,127 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>portfolio</title>
 
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="styles.css">
+
+    <title>Portfolio</title>
 </head>
+
 <body>
-    <!--
-    1- create the navigation bar: home, about, work, resume contact
-    2- create the "about" section, "work" section, "resume" section, and "contact" section
-    3- create the page footer.
-    -->
-    <header>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#work">Work</a>
-            <a href="#resume">Resume</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
-    <main>
-        <section>
-            <h1> welcome to my portfolio -- Gigi Aluko</h1>
-            <img src="/assets/pic 1.jpg" alt="profile image" style="width: 400px;">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/SVlNY5t9mLk?si=hkIVv2nXEmKusvcf" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-         </section>
-         <section id="about">
-            <h3>About Me</h3>
-            <p>Hello! I’m Gigi Aluko — a web developer by skill and a fashion girly at heart 💻✨
 
-I specialize in creating responsive, user-friendly websites that not only work seamlessly but also look good doing it. For me, design and functionality go hand in hand — just like a good outfit, everything has to fit perfectly.
+<header class="header">
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#resume">Resume</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-Beyond coding, I’m deeply into fashion and self-expression. I love exploring trends, curating looks, and sharing tips and tricks on how to elevate your style and step into your confidence. Being “that girl” or the “it girl” isn’t just about what you wear — it’s about how you carry yourself, how you show up, and how you own your space.
+<main>
 
-On my platform, I blend tech and lifestyle — giving you insights into web development while also helping you glow up, stay confident, and build your personal brand. From styling tips to mindset shifts, I’m all about helping you become the best version of yourself — inside and out.
+<section id="home" class="hero">
+    <h1>Welcome to My Portfolio — Gigi Aluko</h1>
 
-Think of me as your go-to for clean code, cute outfits, and leveling up 💅🏽
-</p>
-        <h3>My Skills</h3>
-        <ul>
-            <li>version control with Git & GitHub</li>
-            <li>html5</li>
-        </ul>
-         </section>
-         <section id="work">
-            <h2>My Work</h2>
-            <table border="1">
-                <thead>
-                    <tr>
-                        <th>Projects</th>
-                        <th>Overview</th>
-                        <th>Link</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>portfolio website</td>
-                        <td>this is a portfolio website i built with html</td>
-                        <td><a href="#">view</a></td>
-                    </tr>
+    <img src="/assets/pic 1.jpg" alt="Profile Image" class="profile-image">
 
-                     <tr>
-                        <td>portfolio website</td>
-                        <td>this is a portfolio website i built with html</td>
-                        <td><a href="#">view</a></td>
-                    </tr>
+    <iframe width="560" height="315"
+        src="https://www.youtube.com/embed/SVlNY5t9mLk?si=hkIVv2nXEmKusvcf"
+        title="YouTube video player"
+        allowfullscreen>
+    </iframe>
+</section>
 
-                     <tr>
-                        <td>portfolio website</td>
-                        <td>this is a portfolio website i built with html</td>
-                        <td><a href="#">view</a></td>
-                    </tr>
-                </tbody>
-            </table>
+<section id="about" class="section">
+    <h2>About Me</h2>
 
-         </section>
+    <p>
+        Hello! I'm Gigi Aluko — a web developer by skill and a fashion girly at heart 💻✨
+        I specialize in creating responsive, user-friendly websites that not only work
+        seamlessly but also look amazing.
+    </p>
 
-         <section id="resume">
-            <h2>My Resume</h2>
-            <p>download my resume below</p>
-            <a href="#">download resume</a>
-         </section>
+    <h3>My Skills</h3>
 
-         <section id="contact">
-            <h2>Contact Me</h2>
-           <form>
-            <label for="fullname">Full Name:</label><br>
-            <input type="text" id="fullname" name="fullname">
+    <ul class="skills">
+        <li>Version Control with Git & GitHub</li>
+        <li>HTML5</li>
+    </ul>
+</section>
 
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email">
+<section id="work" class="section">
+    <h2>My Work</h2>
 
-            <label for="message">Message:</label><br>
-            <textarea id="message" name="message"></textarea><br>
+    <table>
+        <thead>
+            <tr>
+                <th>Projects</th>
+                <th>Overview</th>
+                <th>Link</th>
+            </tr>
+        </thead>
 
-            <button type="submit">Send Message</button>
-           </form>
-         </section>
-         <footer>
-            <p>&copy; 2023 Gigi Aluko. All rights reserved.</p>
-         </footer>
-    </main>
-    
+        <tbody>
+            <tr>
+                <td>Portfolio Website</td>
+                <td>This is a portfolio website built using HTML.</td>
+                <td><a href="#">View</a></td>
+            </tr>
+
+            <tr>
+                <td>Landing Page</td>
+                <td>A responsive landing page.</td>
+                <td><a href="#">View</a></td>
+            </tr>
+
+            <tr>
+                <td>Personal Blog</td>
+                <td>A blog website with HTML.</td>
+                <td><a href="#">View</a></td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="resume" class="section">
+    <h2>My Resume</h2>
+
+    <p>Download my resume below.</p>
+
+    <a href="#" class="button">Download Resume</a>
+</section>
+
+<section id="contact" class="section">
+
+    <h2>Contact Me</h2>
+
+    <form class="contact-form">
+
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname">
+
+        <label for="email">Email</label>
+        <input type="email" id="email">
+
+        <label for="message">Message</label>
+        <textarea id="message"></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+</main>
+
+<footer class="footer">
+    <p>&copy; 2023 Gigi Aluko. All rights reserved.</p>
+</footer>
+
 </body>
 </html>

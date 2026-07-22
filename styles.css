@@ -1,0 +1,150 @@
+/* General Styling */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Roboto', sans-serif;
+    background:#f4f4f4;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Header */
+
+.header{
+    background:#1f2937;
+    padding:20px;
+    text-align:center;
+}
+
+/* Navbar */
+
+.navbar a{
+    display:inline-block;
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.navbar a:hover{
+    color:#38bdf8;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:40px;
+}
+
+.hero h1{
+    margin-bottom:20px;
+}
+
+.profile-image{
+    width:300px;
+    border-radius:50%;
+    margin:20px 0;
+}
+
+/* Sections */
+
+.section{
+    background:white;
+    width:85%;
+    margin:30px auto;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.section h2{
+    margin-bottom:20px;
+    color:#1f2937;
+}
+
+/* Skills */
+
+.skills{
+    margin-left:20px;
+}
+
+/* Table */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table, th, td{
+    border:1px solid #ccc;
+}
+
+th{
+    background:#1f2937;
+    color:white;
+}
+
+th, td{
+    padding:12px;
+    text-align:left;
+}
+
+/* Resume Button */
+
+.button{
+    display:inline-block;
+    background:#1f2937;
+    color:white;
+    padding:12px 20px;
+    text-decoration:none;
+    border-radius:6px;
+}
+
+.button:hover{
+    background:#38bdf8;
+}
+
+/* Contact Form */
+
+.contact-form{
+    display:flex;
+    flex-direction:column;
+}
+
+.contact-form input,
+.contact-form textarea{
+    margin:10px 0 20px;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contact-form button{
+    background:#1f2937;
+    color:white;
+    border:none;
+    padding:12px;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.contact-form button:hover{
+    background:#38bdf8;
+}
+
+/* Footer */
+
+.footer{
+    background:#1f2937;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
